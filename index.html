@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtsHub - Discover Creativity</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-palette-fill me-2"></i>ArtsHub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Join Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-outline-light ms-2 px-3" href="register.html">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <img src="https://images.pexels.com/photos/1105666/pexels-photo-1105666.jpeg" alt="Stage Performance" class="hero-image">
+        </div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <h1 class="hero-title fade-in-up">Experience Art, Live Entertainment</h1>
+                        <p class="hero-subtitle fade-in-up" style="animation-delay: 0.3s">
+                            Discover amazing performances, exhibitions, and cultural experiences in your city
+                        </p>
+                        <div class="hero-buttons fade-in-up" style="animation-delay: 0.6s">
+                            <a href="events.html" class="btn btn-primary btn-lg me-3">
+                                <i class="bi bi-calendar-event me-2"></i>Explore Events
+                            </a>
+                            <a href="contact.html" class="btn btn-outline-light btn-lg">
+                                <i class="bi bi-person-plus me-2"></i>Join as Artist
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="bi bi-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Highlights Carousel -->
+    <section class="highlights-section py-5">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-up">
+                <h2 class="section-title">Featured Highlights</h2>
+                <p class="section-subtitle">Don't miss these amazing experiences</p>
+            </div>
+            <div id="highlightsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#highlightsCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#highlightsCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#highlightsCarousel" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="highlight-card" style="background-image: url('https://images.pexels.com/photos/1047442/pexels-photo-1047442.jpeg')">
+                            <div class="highlight-overlay">
+                                <div class="highlight-content">
+                                    <h3>Symphony Under Stars</h3>
+                                    <p>Experience classical music in an outdoor amphitheater</p>
+                                    <a href="events.html" class="btn btn-light">Learn More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="highlight-card" style="background-image: url('https://images.pexels.com/photos/1263986/pexels-photo-1263986.jpeg')">
+                            <div class="highlight-overlay">
+                                <div class="highlight-content">
+                                    <h3>Modern Art Exhibition</h3>
+                                    <p>Discover contemporary masterpieces from emerging artists</p>
+                                    <a href="events.html" class="btn btn-light">Learn More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="highlight-card" style="background-image: url('https://images.pexels.com/photos/1190298/pexels-photo-1190298.jpeg')">
+                            <div class="highlight-overlay">
+                                <div class="highlight-content">
+                                    <h3>Jazz Night Live</h3>
+                                    <p>Intimate performances with world-class jazz musicians</p>
+                                    <a href="events.html" class="btn btn-light">Learn More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="events-section py-5">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-up">
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="section-subtitle">Book your tickets now</p>
+            </div>
+            <div class="row" id="upcomingEvents">
+                <!-- Events will be loaded by JavaScript -->
+            </div>
+            <div class="text-center mt-4">
+                <a href="events.html" class="btn btn-outline-primary btn-lg">
+                    <i class="bi bi-calendar-range me-2"></i>View All Events
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Artists -->
+    <section class="artists-section py-5">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-up">
+                <h2 class="section-title">Featured Artists</h2>
+                <p class="section-subtitle">Meet the talented creators</p>
+            </div>
+            <div class="row" id="featuredArtists">
+                <!-- Artists will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="newsletter-card fade-in-up">
+                        <i class="bi bi-envelope-heart newsletter-icon"></i>
+                        <h3>Stay in the Loop</h3>
+                        <p>Get the latest updates on events, artist spotlights, and exclusive offers</p>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                                <button class="btn btn-primary" type="submit">
+                                    <i class="bi bi-send"></i> Subscribe
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="bi bi-palette-fill me-2"></i>ArtsHub</h5>
+                    <p>Your gateway to incredible art and entertainment experiences. Join our community of artists, performers, and art lovers.</p>
+                    <div class="social-links">
+                        <a href="index.html" class="social-link"><i class="bi bi-facebook"></i></a>
+                        <a href="index.html" class="social-link"><i class="bi bi-instagram"></i></a>
+                        <a href="index.html" class="social-link"><i class="bi bi-twitter"></i></a>
+                        <a href="index.html" class="social-link"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="register.html">Join Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Categories</h6>
+                    <ul class="footer-links">
+                        <li><a href="events.html?category=theatre">Theatre</a></li>
+                        <li><a href="events.html?category=music">Music</a></li>
+                        <li><a href="events.html?category=art">Art</a></li>
+                        <li><a href="events.html?category=dance">Dance</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h6>Contact Info</h6>
+                    <div class="contact-info">
+                        <p><i class="bi bi-geo-alt"></i> 123 Arts District, Creative City 12345</p>
+                        <p><i class="bi bi-telephone"></i> (555) 123-ARTS</p>
+                        <p><i class="bi bi-envelope"></i> hello@artshub.com</p>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="footer-copyright">&copy; 2025 ArtsHub. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="footer-link me-3">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
